@@ -1,0 +1,16 @@
+reports/
+evidence/private/
+*.log
+*.csv
+*.json
+*.bak
+*.part
+*.img
+*.zip
+*.7z
+*.tar
+*.apk
+*.key
+*.pem
+*.p12
+.env
