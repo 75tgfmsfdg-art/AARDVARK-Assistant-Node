@@ -10,6 +10,10 @@ Prepare a secondary PC as a maintainable assistant and network node using read-o
 
 Windows 11 and Debian are candidates. Windows uses PowerShell and signed drivers; Debian uses apt and vendor-supported firmware tooling. Hardware and RAM determine fit. Do not expose remote administration to the public Internet.
 
+## Current home-server plan
+
+The current plan is a minimal, headless Debian stable amd64 server on the Dell Inspiron 3138, subject to one final read-only audit of boot mode and disk health. The historical 4 GiB RAM / two-core baseline is suitable for a small Persona service and network utilities, not demanding local model inference. See [the OS and installer plan](docs/OS-INSTALLER-PLAN.md).
+
 ## Reproducible workflow
 
 Capture model, CPU/RAM/storage, UEFI/Secure Boot, network adapter, and OS. Back up owner data and record recovery media. Choose Windows maintenance vs Debian based on support and workload. Install vendor-signed drivers. Enable only needed services. Limit VPN access to selected endpoints. Verify updates, recovery, logs, and resource use.
