@@ -28,3 +28,7 @@ Keep device identifiers, personal reports, credentials, recovery keys, account d
 ## License
 
 Original documentation is MIT licensed. Third-party projects and trademarks retain their own licenses.
+
+## Project updates
+
+Routine verified updates follow the [shared project publishing and improvement policy](https://github.com/75tgfmsfdg-art/Persona-Independent-AI/blob/main/docs/PROJECT-PUBLISHING-POLICY.md).
